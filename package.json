@@ -39,7 +39,7 @@
     "publint": "^0.3.25",
     "rolldown": "1.2.14",
     "typescript": "7.0.2",
-    "vite": "8.3.3",
+    "vite": "8.3.7",
     "vitest": "5.0.3"
   },
   "engines": {
